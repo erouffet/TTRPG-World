@@ -14,6 +14,6 @@ app.get('/', (req, res) => {
 });
 
 // Server setup
-app.listen(3000, () => {
-    console.log("server running on http://localhost:3000/")
+app.listen(8000, () => {
+    console.log("server running on http://localhost:8000/")
 })
