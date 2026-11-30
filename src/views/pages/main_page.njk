@@ -2,12 +2,12 @@
 <html>
 <head>
     <script src="https://kit.fontawesome.com/fc01f6fa6b.js" crossorigin="anonymous"></script>
-    <title>{% block title %}Default Title{% endblock %}</title>
+    <title>{% block title %}{% endblock %}</title>
 </head>
 <body>
     <header>
         {% block header %}
-        <!-- Default content -->
+        {% include 'partials/header.njk' %}
         {% endblock %}
     </header>
     <main>
@@ -17,7 +17,7 @@
     </main>
     <footer>
         {% block footer %}
-        <!-- Default content -->
+        {% include 'partials/footer.njk' %}
         {% endblock %}
     </footer>
 </body>

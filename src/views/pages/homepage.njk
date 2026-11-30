@@ -1,18 +1,7 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <script src="https://kit.fontawesome.com/fc01f6fa6b.js" crossorigin="anonymous"></script>
-    <title>Title</title>
-</head>
-<body>
-    <header>
-        <h1>Welcome to TTRPG World</h1>
-    </header>
-    <main>
-        <p>hi</p>
-    </main>
-    <footer>
-        <p>footer</p>
-    </footer>
-</body>
-</html>
+{% extends 'pages/main_page.njk' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <p>Welcome to the homepage!</p>
+{% endblock %}

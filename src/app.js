@@ -1,6 +1,7 @@
 // Importing modules
 const express = require('express');
 const nunjucks = require('nunjucks');
+const path = require('node:path');
 
 const app = express();
 
