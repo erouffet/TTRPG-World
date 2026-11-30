@@ -4,14 +4,13 @@ const nunjucks = require('nunjucks');
 
 const app = express();
 
-// Import nunjucks 
-nunjucks.configure('views/pages', {
+nunjucks.configure(path.join(__dirname, 'views'), {
     autoescape: true,
     express: app
 });
 
 app.get('/', (req, res) => {
-  res.render('homepage.njk');
+  res.render('pages/homepage.njk');
 });
 
 // Server setup

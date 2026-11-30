@@ -11,4 +11,4 @@ function getRandomWisdom() {
 
 let wisdomFooter = getRandomWisdom();
 
-export default wisdomFooter;
+module.exports = wisdomFooter;
