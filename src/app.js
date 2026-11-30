@@ -5,7 +5,7 @@ const nunjucks = require('nunjucks');
 const app = express();
 
 // Import nunjucks 
-nunjucks.configure('pages', {
+nunjucks.configure('views/pages', {
     autoescape: true,
     express: app
 });
